@@ -1,0 +1,10 @@
+What is the difference between AI and machine learning?
+What is deep learning and how does it differ from machine learning?
+What is natural language processing?
+What are large language models and how do they work?
+What is retrieval-augmented generation (RAG)?
+What are vector databases used for?
+What is prompt engineering?
+What is fine-tuning and what is LoRA?
+What are the main concerns in AI ethics?
+What does the future of AI look like?

@@ -1,0 +1,21 @@
+Introduction to Artificial Intelligence and Machine Learning
+
+Artificial intelligence (AI) is the simulation of human intelligence processes by computer systems. These processes include learning, reasoning, and self-correction. Machine learning (ML) is a subset of AI that provides systems the ability to automatically learn and improve from experience without being explicitly programmed.
+
+Deep learning is a subset of machine learning that uses neural networks with many layers to learn representations of data. It has achieved breakthrough performance in image recognition, speech recognition, natural language processing, and game playing.
+
+Natural language processing (NLP) is a branch of AI that deals with the interaction between computers and humans using natural language. NLP tasks include text classification, named entity recognition, machine translation, question answering, and text generation.
+
+Large language models (LLMs) are neural networks trained on massive text datasets that can generate coherent and contextually relevant text. Examples include GPT-4, Claude, and LLaMA. These models use the transformer architecture, which relies on attention mechanisms to process sequences of text.
+
+Retrieval-augmented generation (RAG) combines information retrieval with text generation. A RAG system first retrieves relevant documents from a knowledge base, then uses a language model to generate an answer grounded in the retrieved content. This approach reduces hallucinations and allows models to access up-to-date information.
+
+Vector databases store high-dimensional embeddings and enable efficient similarity search. They are a core component of RAG systems, semantic search engines, and recommendation systems. Popular vector databases include FAISS, Pinecone, Weaviate, and Chroma.
+
+Prompt engineering is the practice of designing and optimising input prompts to get desired outputs from language models. Techniques include few-shot prompting, chain-of-thought prompting, and role-based prompting.
+
+Fine-tuning adapts a pre-trained model to a specific task or domain by training it on a smaller, task-specific dataset. Parameter-efficient fine-tuning methods like LoRA and QLoRA reduce the computational cost by only updating a small subset of model parameters.
+
+AI ethics encompasses the moral principles and guidelines for the responsible development and deployment of AI systems. Key concerns include bias and fairness, transparency and explainability, privacy, accountability, and the societal impact of automation.
+
+The future of AI includes multimodal systems that process text, images, audio, and video together; autonomous agents that can plan and execute multi-step tasks; and AI systems that can reason, plan, and learn from minimal examples.
